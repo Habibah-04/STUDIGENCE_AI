@@ -113,7 +113,7 @@ This link expires in 30 minutes and can only be used once.
 If you did not request this reset, please ignore this email.
 
 Regards,
-STUDIGENCE AI Team
+STUDIGENCE AI 
 """)
 
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:

@@ -6,6 +6,8 @@ from pathlib import Path
 import streamlit as st
 from dotenv import load_dotenv
 
+load_dotenv()
+
 from src.db import (
     init_db,
     authenticate,
@@ -79,7 +81,7 @@ if "user" not in st.session_state:
 if "page" not in st.session_state:
     st.session_state.page = "Dashboard"
 
-def get_config_value(key, default=""):
+def get_setting(key, default=""):
     """Read a setting safely from Streamlit secrets, then environment variables."""
     try:
         value = st.secrets.get(key, None)
@@ -93,9 +95,9 @@ def get_config_value(key, default=""):
 
 
 def send_password_reset_email(email, token):
-    smtp_email = get_config_value("SMTP_EMAIL")
-    smtp_password = get_config_value("SMTP_APP_PASSWORD")
-    app_url = get_config_value("APP_URL", "http://localhost:8501").rstrip("/")
+    smtp_email = get_setting("SMTP_EMAIL")
+    smtp_password = get_setting("SMTP_APP_PASSWORD")
+    app_url = get_setting("APP_URL", "http://localhost:8501").rstrip("/")
 
     if not smtp_email or not smtp_password:
         raise ValueError("Email service is not configured.")

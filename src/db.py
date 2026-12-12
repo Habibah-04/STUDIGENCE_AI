@@ -316,3 +316,79 @@ def delete_revision(uid, rid):
     with conn() as c:
         c.execute("DELETE FROM revisions WHERE id=? AND user_id=?", (rid, uid))
         c.commit()
+
+def create_password_reset_token(email):
+    import hashlib
+    from datetime import datetime, timedelta
+    import secrets
+
+    email = email.strip().lower()
+    token = secrets.token_urlsafe(32)
+    token_hash = hashlib.sha256(token.encode()).hexdigest()
+    expiry = (datetime.utcnow() + timedelta(minutes=30)).isoformat()
+
+    with conn() as c:
+        user = c.execute(
+            "SELECT id FROM users WHERE email=?",
+            (email,)
+        ).fetchone()
+
+        if not user:
+            return None
+
+        c.execute(
+            """INSERT INTO password_reset_tokens
+               (user_id, token_hash, expires_at, used)
+               VALUES (?, ?, ?, 0)""",
+            (user["id"], token_hash, expiry)
+        )
+        c.commit()
+
+    return token
+
+
+def reset_password_with_token(token, new_password):
+    import hashlib
+    import secrets
+    from datetime import datetime
+
+    if len(new_password) < 8:
+        raise ValueError("Password must contain at least 8 characters.")
+
+    token_hash = hashlib.sha256(token.encode()).hexdigest()
+
+    with conn() as c:
+        record = c.execute(
+            """SELECT * FROM password_reset_tokens
+               WHERE token_hash=? AND used=0""",
+            (token_hash,)
+        ).fetchone()
+
+        if not record:
+            return False
+
+        expiry = datetime.fromisoformat(record["expires_at"])
+
+        if datetime.utcnow() > expiry:
+            return False
+
+        salt = secrets.token_hex(16)
+        password_hash = _hash(new_password, salt)
+
+        c.execute(
+            """UPDATE users
+               SET password_hash=?, salt=?
+               WHERE id=?""",
+            (password_hash, salt, record["user_id"])
+        )
+
+        c.execute(
+            """UPDATE password_reset_tokens
+               SET used=1
+               WHERE user_id=?""",
+            (record["user_id"],)
+        )
+
+        c.commit()
+
+    return True

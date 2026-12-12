@@ -1,6 +1,6 @@
 
 # STUDIGENCE AI
-### An AI-Powered All-in-One Student Learning and Academic Assistance Platform
+### An AI-Powered All-in-One Student Learning and Academic Study Assistance Platform
 
 <p align="center">
   <strong>Learn Smarter. Prepare Better. Grow Further.</strong>

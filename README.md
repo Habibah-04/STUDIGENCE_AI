@@ -366,8 +366,6 @@ I developed STUDIGENCE AI with the objective of creating a unified digital learn
 
 This project provided me with practical experience in Python application development, database management, AI integration, document processing and interactive web application development.
 
-I would also like to acknowledge the developers and open-source communities behind the technologies and libraries used in this project.
-
 ---
 
 <p align="center">

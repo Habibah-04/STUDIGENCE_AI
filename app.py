@@ -44,10 +44,8 @@ init_db()
 ensure_extra_tables()
 apply_styles()
 
-# Fix dashboard navigation text wrapping
 st.markdown("""
 <style>
-/* Target only dashboard navigation cards */
 .st-key-dashboard_nav div[data-testid="stButton"] button {
     height: auto !important;
     min-height: 96px !important;
@@ -59,7 +57,6 @@ st.markdown("""
     text-overflow: clip !important;
 }
 
-/* Remove ellipsis and allow multiple lines */
 .st-key-dashboard_nav div[data-testid="stButton"] button p {
     display: block !important;
     white-space: normal !important;
@@ -180,7 +177,6 @@ def auth_screen():
                     "Please check assets/studigence_mascot.gif"
                 )
 
-    # If the user opened an email reset link, show only the new-password form.
     reset_token = st.query_params.get("reset_token")
     if reset_token:
         st.markdown("### Create a New Password")
@@ -317,8 +313,6 @@ def auth_screen():
                                     reset_token,
                                 )
 
-                            # Keep the response generic to avoid revealing
-                            # whether an email address has an account.
                             st.success(
                                 "If an account exists for that email, "
                                 "a password reset link has been sent."

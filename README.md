@@ -192,7 +192,7 @@ Displays learning and productivity information based on recorded application act
 
 Supports account-related application settings and user preferences.
 
-### Additional Capability: Focus Tracking
+### 15. Additional Capability: Focus Tracking
 
 The application includes focus-session tracking functionality to record study activity and support productivity analysis.
 

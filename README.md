@@ -20,7 +20,6 @@
   <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit" />
   <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite" />
   <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=google" />
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" />
 </p>
 
 ---

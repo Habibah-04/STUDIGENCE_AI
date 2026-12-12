@@ -1,4 +1,3 @@
-
 # STUDIGENCE AI
 ### An AI-Powered All-in-One Student Learning and Academic Assistance Platform
 
@@ -7,243 +6,135 @@
 </p>
 
 <p align="center">
-  <a href="https://studigence-ai.streamlit.app/">
-    <img src="https://img.shields.io/badge/Live%20Demo-Streamlit-red?style=for-the-badge&logo=streamlit" alt="Live Demo">
-  </a>
-  <a href="https://github.com/Habibah-04/STUDIGENCE_AI">
-    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite" />
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=google" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite" alt="SQLite">
-  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=google" alt="Gemini">
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License">
-</p>
-
----
-
-## Table of Contents
-
-- [About the Project](#about-the-project)
-- [Problem Statement](#problem-statement)
-- [Project Objectives](#project-objectives)
-- [Key Features](#key-features)
-- [Creative Studio](#creative-studio)
-- [What Makes STUDIGENCE AI Different?](#what-makes-studigence-ai-different)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Project Structure](#project-structure)
-- [Installation and Setup](#installation-and-setup)
-- [Gemini API Configuration](#gemini-api-configuration)
-- [Deployment](#deployment)
-- [Security and Data Management](#security-and-data-management)
-- [Testing](#testing)
-- [Current Limitations](#current-limitations)
-- [Future Enhancements](#future-enhancements)
-- [Project Information](#project-information)
-- [Author](#author)
 
 ---
 
 ## About the Project
 
-**STUDIGENCE AI** is an AI-powered student learning and academic assistance platform developed as an MCA project using Python and Streamlit.
+**STUDIGENCE AI** is an AI-powered student learning and academic assistance platform that I developed as part of my Master of Computer Applications (MCA) project.
 
-The platform brings academic learning, examination preparation, study planning, performance tracking, career guidance and educational content creation into a unified web application.
+The idea behind this project was to bring different academic activities into one integrated platform rather than requiring students to switch between multiple applications for learning, examination preparation, note-making, revision, study planning and career development.
 
-Students frequently use multiple applications for notes, assignments, quizzes, revision, career preparation and learning assistance. Managing these activities separately can make the learning process fragmented and less organized.
+I developed STUDIGENCE AI using Python and Streamlit, integrating Google Gemini AI for intelligent academic assistance and SQLite for structured user-data management.
 
-STUDIGENCE AI aims to simplify this experience by providing students with a centralized digital learning environment.
+The platform is designed to support students from school to university level, as well as competitive examination aspirants and lifelong learners.
 
-The application combines:
-- AI-powered academic assistance.
-- Topic-based examination preparation.
-- PDF-based learning support.
-- Study planning and task management.
-- Learning performance analysis.
-- Career and resume assistance.
-- Educational content generation.
-
-**Target Users:** School students, college students, university students, competitive examination aspirants and lifelong learners.
-
----
+My objective was to create a practical, interactive and user-friendly learning environment that combines AI assistance with everyday student productivity tools.
 
 ## Problem Statement
 
-Students often face difficulties managing different academic activities through separate digital platforms.
+Students often depend on multiple platforms for their academic activities. Managing learning resources, preparing assignments, revising concepts, tracking performance and exploring career opportunities separately can make the learning process fragmented.
 
-Some common challenges include:
-
-1. Difficulty understanding complex academic concepts.
-2. Lack of organized study and revision schedules.
-3. Time-consuming preparation of notes and assignments.
-4. Limited analysis of quiz performance and mistakes.
-5. Difficulty identifying topics that require additional practice.
-6. Lack of integrated academic and career preparation tools.
-7. Dependence on multiple applications for everyday learning activities.
-
-STUDIGENCE AI addresses these challenges through an integrated student assistance platform.
-
----
+Through STUDIGENCE AI, I aimed to address these challenges by developing a centralized platform that brings academic assistance, examination preparation, productivity management and career-related tools together.
 
 ## Project Objectives
 
-- Provide AI-assisted explanations of academic topics.
-- Support students in understanding and revising concepts.
-- Generate practice questions for examination preparation.
-- Extract and process selectable text from PDF documents.
-- Organize study tasks and deadlines.
-- Maintain quiz history and learning performance records.
-- Identify frequently incorrect answers for revision.
-- Assist with career exploration and resume preparation.
-- Generate educational PDFs, presentations and diagrams.
-- Provide a centralized interface for academic productivity.
+- To develop an integrated AI-powered learning platform.
+- To simplify complex academic concepts through AI assistance.
+- To support topic-based examination preparation.
+- To make PDF-based learning and revision easier.
+- To organize study tasks and academic activities.
+- To analyze quiz performance and learning mistakes.
+- To assist students with resume preparation and career exploration.
+- To provide tools for generating educational content.
+- To create a personalized and organized student learning experience.
 
 ---
 
-## Key Features
+## Features and Modules
 
 ### 1. Dashboard
-
-Provides an overview of student learning activities, tasks, quiz performance and progress.
+A centralized dashboard providing an overview of student activities, learning progress, tasks and academic performance.
 
 ### 2. AI Study Tutor
-
-An AI-assisted learning environment that supports:
-- Concept explanations.
+An interactive AI-powered learning assistant that helps students understand academic concepts through:
+- Topic explanations.
 - Level-based learning assistance.
 - Examples and analogies.
 - Programming explanations.
-- Checking student understanding.
+- Understanding checks.
 - Teach-back style feedback.
 
 ### 3. PDF Lab
-
-Allows students to work with PDF study materials.
-
-Features include:
+A document-based learning module that supports:
 - PDF text extraction.
 - Content summarization.
-- Practice-question generation.
-- AI-assisted document understanding.
-
-*Note: The current implementation extracts selectable PDF text.*
+- AI-generated practice questions.
+- Learning assistance based on uploaded documents.
 
 ### 4. Exam and Quiz Center
-
-Supports topic-based examination practice.
-
-Features:
+An examination preparation module that supports:
 - Topic-based question generation.
 - Multiple-choice questions.
 - Automatic answer evaluation.
-- Explanations and feedback.
-- Quiz attempt history.
+- Answer explanations.
+- Quiz performance records.
 
 ### 5. Study Planner
-
-Helps students organize academic activities through:
-- Study tasks.
-- Priorities.
-- Deadlines.
-- Task status.
-- Completion tracking.
+A productivity module designed to help students organize their academic activities through tasks, priorities, deadlines and completion tracking.
 
 ### 6. Learning DNA
-
-Analyzes recorded quiz performance to provide insights into learning progress and topic-wise performance.
+A learning-performance analysis feature that uses recorded quiz attempts to provide insights into student performance.
 
 ### 7. Mistake DNA
-
-Maintains records of incorrect quiz answers to help students identify concepts that need additional attention.
+Maintains records of incorrect quiz answers to help students identify concepts that require additional practice and revision.
 
 ### 8. Memory and Revision
-
-Supports revision management through recorded learning activities and a spaced-repetition-inspired revision workflow.
+Supports the organization of learning and revision activities through saved revision records and a spaced-repetition-inspired workflow.
 
 ### 9. Career Intelligence
-
-Provides AI-assisted career exploration, career roadmaps, skill suggestions and interview preparation guidance.
+Provides AI-assisted career exploration, learning roadmaps, skill suggestions and interview preparation guidance.
 
 ### 10. Resume Studio
-
-Supports resume preparation through:
-- Resume creation.
-- Resume preview.
-- Document export.
-- AI-assisted resume feedback.
+A resume assistance module that supports resume creation, document generation, preview and AI-assisted feedback.
 
 ### 11. YouTube Learning Finder
-
-Helps students discover educational resources by generating focused YouTube search links for selected topics.
+Helps students discover relevant educational resources through topic-specific YouTube search links.
 
 ### 12. Notes and Assignment Studio
-
-Provides facilities for organizing study notes and generating structured assignment content.
+Provides tools for managing study notes and generating structured academic assignment content.
 
 ### 13. Analytics
+Presents information about recorded learning activities and productivity to help students understand their progress.
 
-Displays learning and productivity information based on recorded application activities.
-
-### 14. Settings and Account Management
-
-Supports account-related application settings and user preferences.
+### 14. Account Management
+Supports student registration, authentication and individual account-related data management.
 
 ### 15. Additional Capability: Focus Tracking
-
-The application includes focus-session tracking functionality to record study activity and support productivity analysis.
+Includes focus-session tracking functionality to record study activity and support productivity analysis.
 
 ---
 
 ## Creative Studio
 
-Creative Studio provides educational content creation utilities.
+One of the additional components I developed is **Creative Studio**, which brings educational content creation utilities into the platform.
 
-| Feature | Description |
+| Tool | Functionality |
 |---|---|
-| Image-to-PDF Converter | Combines supported images into a PDF document. |
+| Image-to-PDF Converter | Converts supported images into PDF documents. |
 | AI Topic Diagram Generator | Generates educational diagrams with downloadable PNG and Mermaid source. |
-| Study PDF Generator | Creates formatted educational PDF documents from prompts. |
-| PowerPoint Generator | Creates educational presentations from user prompts. |
-| Image Notes Assistant | Uses a vision-capable Gemini model to explain or simplify uploaded study-note images. |
-
----
-
-## What Makes STUDIGENCE AI Different?
-
-### 1. Integrated Learning Environment
-
-Combines academic assistance, examination preparation, planning and career development in one application.
-
-### 2. Interactive Learning Approach
-
-Encourages students to explain concepts in their own words and evaluate their understanding with AI assistance.
-
-### 3. Learning Performance Tracking
-
-Uses recorded quiz attempts and mistakes to help students identify areas requiring improvement.
-
-### 4. Educational Content Creation
-
-Provides tools for generating study PDFs, presentations and topic diagrams.
-
-### 5. User-Based Data Management
-
-Maintains individual student accounts and associates learning activities with the corresponding user.
+| Study PDF Generator | Creates formatted educational PDFs from user prompts. |
+| PowerPoint Generator | Generates educational presentations from prompts. |
+| Image Notes Assistant | Uses AI-based image understanding to explain and simplify uploaded study notes. |
 
 ---
 
 ## Technology Stack
 
-| Technology | Purpose |
+I used the following technologies and libraries during development:
+
+| Technology | Implementation |
 |---|---|
-| Python | Core programming language |
-| Streamlit | Web application framework |
-| SQLite | Relational database |
-| Google Gemini API | AI-assisted functionality |
+| Python | Core application development |
+| Streamlit | Interactive web interface |
+| SQLite | Database management |
+| Google Gemini API | AI-powered functionality |
 | google-genai | Gemini API integration |
 | Pandas | Data processing |
 | PyMuPDF | PDF text extraction |
@@ -252,47 +143,47 @@ Maintains individual student accounts and associates learning activities with th
 | python-pptx | PowerPoint generation |
 | python-docx | Word document generation |
 | Matplotlib | Diagram generation |
-| Plotly | Interactive visualizations |
+| Plotly | Data visualization |
 | Requests | HTTP requests |
-| python-dotenv | Environment variable management |
-| Pytest | Automated testing |
+| python-dotenv | Environment configuration |
+| Pytest | Application testing |
 
 ---
 
 ## System Architecture
 
-STUDIGENCE AI follows a modular application architecture.
+STUDIGENCE AI follows a modular application architecture that separates the user interface, application functionality, AI services, database operations and document-processing utilities.
 
 ```text
-             STUDENT / USER
-                   |
-                   v
-          STREAMLIT INTERFACE
-                   |
-                   v
-          APPLICATION MODULES
-                   |
-       +-----------+-----------+
-       |           |           |
-       v           v           v
-   AI SERVICES  DATABASE   DOCUMENT TOOLS
-       |           |           |
-       v           v           v
-  GEMINI API    SQLITE     PDF / PPT / DOCX
-       |           |           |
-       +-----------+-----------+
-                   |
-                   v
-          LEARNING OUTPUTS
+                 STUDENT
+                    |
+                    v
+             STREAMLIT UI
+                    |
+                    v
+           APPLICATION MODULES
+                    |
+        +-----------+-----------+
+        |           |           |
+        v           v           v
+     AI LAYER   DATABASE    UTILITIES
+        |           |           |
+        v           v           v
+   GEMINI API    SQLITE    PDF / PPT / DOCX
+        |           |           |
+        +-----------+-----------+
+                    |
+                    v
+             LEARNING OUTPUTS
 ```
 
-### Architecture Components
+### Architecture Overview
 
-1. **Presentation Layer:** Streamlit interface for user interaction.
-2. **Application Layer:** Handles academic modules and application workflows.
-3. **Database Layer:** SQLite stores user accounts and learning records.
-4. **AI Integration Layer:** Connects AI-dependent features with Google Gemini.
-5. **Utility Layer:** Supports PDF processing, image handling, document generation and visualizations.
+- **Presentation Layer:** Streamlit-based user interface.
+- **Application Layer:** Handles learning modules and application workflows.
+- **AI Layer:** Integrates Google Gemini for AI-assisted functionality.
+- **Database Layer:** Stores user accounts and individual learning records.
+- **Utility Layer:** Handles document generation, PDF processing, image operations and visualizations.
 
 ---
 
@@ -302,7 +193,6 @@ STUDIGENCE AI follows a modular application architecture.
 STUDIGENCE_AI/
 │
 ├── app.py
-│
 ├── src/
 │   ├── db.py
 │   ├── ai.py
@@ -314,13 +204,9 @@ STUDIGENCE_AI/
 │   └── creative_studio.py
 │
 ├── pages/
-│
 ├── assets/
-│
 ├── data/
-│
 ├── tests/
-│
 ├── .streamlit/
 │
 ├── .env.example
@@ -329,273 +215,151 @@ STUDIGENCE_AI/
 ├── pytest.ini
 ├── run_windows.bat
 ├── run_mac_linux.sh
-│
 └── README.md
 ```
 
----
+## Installation and Execution
 
-## Installation and Setup
+STUDIGENCE AI is developed using Python and Streamlit.
 
-### Prerequisites
-
-- Python 3.10 or later.
-- Git.
-- Web browser.
-- Internet connection for AI-powered features.
-
-### Step 1: Clone the Repository
+The application can be run locally using the following commands:
 
 ```bash
 git clone https://github.com/Habibah-04/STUDIGENCE_AI.git
-```
 
-### Step 2: Open the Project Directory
-
-```bash
 cd STUDIGENCE_AI
+
+python -m venv .venv
 ```
 
-### Step 3: Create a Virtual Environment
-
-**Windows:**
+Activate the virtual environment and install the project dependencies:
 
 ```bash
-py -3.11 -m venv .venv
-```
-
-**Linux/macOS:**
-
-```bash
-python3 -m venv .venv
-```
-
-### Step 4: Activate the Environment
-
-**Windows PowerShell:**
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-If activation is blocked:
-
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
-```
-
-**Windows CMD:**
-
-```cmd
-.venv\Scripts\activate
-```
-
-**Linux/macOS:**
-
-```bash
-source .venv/bin/activate
-```
-
-### Step 5: Install Dependencies
-
-```bash
-python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### Step 6: Configure the API
-
-Follow the [Gemini API Configuration](#gemini-api-configuration) section.
-
-### Step 7: Run the Application
-
-```bash
-streamlit run app.py
-```
-
-Open the URL displayed in your terminal, usually:
-
-```text
-http://localhost:8501
-```
-
----
-
-## Gemini API Configuration
-
-STUDIGENCE AI uses Google's Gemini API for AI-assisted learning and content generation.
-
-### Step 1: Generate an API Key
-
-Visit:
-
-https://aistudio.google.com/apikey
-
-Create an API key.
-
-### Step 2: Create a .env File
-
-Create a file named `.env` in the root directory.
-
-Add:
+Configure the required Gemini API credentials using environment variables or Streamlit Secrets.
 
 ```env
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=your_supported_gemini_model
+GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=your_supported_model
 ```
 
-Use the model identifier supported by your current AI integration and configuration.
-
-### Step 3: Restart the Application
+Run the application:
 
 ```bash
 streamlit run app.py
 ```
 
-**Important Security Guidelines:**
+The application runs locally at:
 
-- Never upload `.env` to GitHub.
-- Never share your API key publicly.
-- Do not hardcode API keys in Python files.
-- Use Streamlit Secrets for cloud deployment.
-- Gemini API availability and usage are subject to Google's quota and billing policies.
+`http://localhost:8501`
 
----
+## AI Integration
 
-## Deployment
+I integrated Google's Gemini API to provide intelligent academic assistance and content generation capabilities.
 
-The application can be deployed using Streamlit Community Cloud.
+The AI integration supports functionality such as:
 
-### Deployment Steps
+- Academic concept explanations.
+- Study-content generation.
+- Topic-based question generation.
+- Resume feedback.
+- Learning assistance.
+- Image-based study-note understanding.
 
-1. Push the project to GitHub.
-2. Visit https://share.streamlit.io/
-3. Sign in with GitHub.
-4. Select **Create App**.
-5. Select repository: `Habibah-04/STUDIGENCE_AI`.
-6. Choose branch: `main`.
-7. Set the main file path to `app.py`.
-8. Configure the required secrets.
-9. Deploy the application.
+AI functionality is optional for local application operations that do not require external AI services. AI-dependent features require valid API configuration and internet connectivity.
 
-### Streamlit Secrets
+## Database and Security
 
-In the application's Advanced Settings / Secrets section, configure:
+SQLite is used as the relational database for storing application data.
 
-```toml
-GEMINI_API_KEY = "your_gemini_api_key"
-GEMINI_MODEL = "your_supported_gemini_model"
-```
+The database manages user accounts and associated learning information, including tasks, quiz attempts, mistakes, documents, notes and other recorded activities.
 
-Use the same model identifier configured for your application.
+Security-related implementation includes:
 
-### Live Application
-
-https://studigence-ai.streamlit.app/
-
-**Deployment Note:** The current application uses SQLite. Streamlit Community Cloud storage should not be treated as durable persistent storage. For a production multi-user deployment, consider managed PostgreSQL and private document storage.
-
----
-
-## Security and Data Management
-
-The project includes security and data-management practices such as:
-
-- Password hashing using PBKDF2-HMAC-SHA256 with individual salts.
+- PBKDF2-HMAC-SHA256 password hashing.
+- Individual password salts.
 - User-specific database operations.
-- Environment-based API configuration.
-- Separation of application logic and database operations.
-- Configurable SQLite database path through `STUDIGENCE_DB_PATH`.
+- Environment-based API credential management.
+- Configurable database location through `STUDIGENCE_DB_PATH`.
 
-For production deployment, additional security testing, session protection, access controls and managed database infrastructure are recommended.
-
----
+The current SQLite implementation is intended for a local demonstration or single-instance prototype.
 
 ## Testing
 
-The repository includes a `tests/` directory and uses Pytest.
+The project includes a test suite using Pytest.
 
-Run the test suite:
+The tests can be executed with:
 
 ```bash
 pytest -v
 ```
 
-Test results should be reported only after executing the tests in the current project environment.
-
----
-
 ## Current Limitations
 
-STUDIGENCE AI is an academic software prototype.
+Although STUDIGENCE AI integrates multiple academic utilities, certain functionalities have defined implementation boundaries:
 
-Some current implementation boundaries include:
-
-- Learning DNA uses recorded quiz performance rather than a separately trained predictive machine learning model.
-- PDF Lab does not currently provide OCR for scanned documents.
-- YouTube Learning Finder generates search links rather than independently verifying and ranking videos.
-- Focus tracking records study-session activity; it does not perform full device or website monitoring.
-- AI-generated responses may contain inaccuracies and should be verified using reliable academic resources.
-- AI-dependent features require a valid Gemini API configuration and internet connectivity.
-- Production-grade vector-based RAG, live job scraping, institutional integrations and proctored examinations are outside the current implementation scope.
-
----
+- PDF Lab currently supports selectable-text extraction rather than OCR for scanned PDFs.
+- Learning DNA analyzes recorded quiz performance and is not a predictive machine learning model.
+- Skill assessment is not based on automated industry-wide skill verification.
+- YouTube Learning Finder generates search links without independently verifying or ranking videos.
+- Focus tracking records study activity rather than monitoring the complete device.
+- AI-generated responses may require academic verification.
+- Advanced production-grade RAG, live job scraping, institutional integrations and proctored examinations are outside the current implementation scope.
 
 ## Future Enhancements
 
-Potential future improvements include:
+I plan to explore the following improvements in future versions:
 
-- Retrieval-Augmented Generation (RAG) for uploaded academic documents.
+- Retrieval-Augmented Generation (RAG) for uploaded study materials.
 - OCR support for scanned PDFs and handwritten notes.
 - Multilingual AI tutoring.
-- Personalized learning recommendations.
-- Advanced performance analytics.
+- More advanced personalized learning recommendations.
+- Improved learning analytics.
 - Cloud database integration.
-- Mobile application development.
+- Mobile application support.
 - Institutional LMS integration.
-- Collaborative study groups.
-- Improved document management and security.
-- More advanced career and skill assessment tools.
+- Collaborative learning functionality.
+- Enhanced career and skill assessment tools.
 
 ---
 
 ## Project Information
 
-| Field | Details |
+| Detail | Information |
 |---|---|
 | Project Name | STUDIGENCE AI |
 | Project Title | An AI-Powered All-in-One Student Learning and Academic Assistance Platform |
 | Project Type | MCA Project |
-| Student | Habibah Qamar |
+| Developed By | Habibah Qamar |
 | Course | Master of Computer Applications (MCA) |
 | Institute | KIPM – College of Management, GIDA, Gorakhpur |
 | University | Dr. A.P.J. Abdul Kalam Technical University, Lucknow |
 | Academic Session | 2026–2027 |
 | Project Guide | Mr. Hrishikesh Tripathi |
 
----
-
 ## Author
 
 **Habibah Qamar**
 
-- GitHub: https://github.com/Habibah-04
-- Portfolio: https://myportfolio-auif.onrender.com
-- Project Repository: https://github.com/Habibah-04/STUDIGENCE_AI
+- GitHub: [Habibah-04](https://github.com/Habibah-04)
+- Portfolio: [My Portfolio](https://myportfolio-auif.onrender.com)
+- Project Repository: [STUDIGENCE AI](https://github.com/Habibah-04/STUDIGENCE_AI)
 
 ---
 
 ## Acknowledgement
 
-STUDIGENCE AI has been developed using Python, Streamlit, SQLite, Google Gemini API and several open-source technologies.
+I developed STUDIGENCE AI with the objective of creating a unified digital learning environment that makes academic assistance and student productivity more accessible.
 
-Special thanks to the developers, contributors and communities behind these technologies for their documentation, tools and resources.
+This project provided me with practical experience in Python application development, database management, AI integration, document processing and interactive web application development.
+
+I would also like to acknowledge the developers and open-source communities behind the technologies and libraries used in this project.
 
 ---
 
 <p align="center">
-  <strong>STUDIGENCE AI</strong>
-  <br>
+  <strong>STUDIGENCE AI</strong><br>
   Learn Smarter. Prepare Better. Grow Further.
 </p>

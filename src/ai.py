@@ -5,13 +5,10 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-
-# Load .env from the main project directory
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_FILE = BASE_DIR / ".env"
 
 load_dotenv(ENV_FILE, override=True)
-
 
 def _get_secret(name, default=""):
     """Read configuration from environment or Streamlit secrets."""

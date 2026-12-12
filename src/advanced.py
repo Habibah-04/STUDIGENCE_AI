@@ -33,7 +33,6 @@ def ensure_extra_tables():
             id INTEGER PRIMARY KEY AUTOINCREMENT,user_id INTEGER NOT NULL,title TEXT NOT NULL,
             target_date TEXT NOT NULL,progress INTEGER DEFAULT 0,created_at TEXT NOT NULL);
         """)
-        # Add newer resume fields to existing databases without deleting saved data.
         existing = {row[1] for row in c.execute("PRAGMA table_info(resume_data)").fetchall()}
         additions = {
             'linkedin': "TEXT DEFAULT ''", 'github': "TEXT DEFAULT ''",
@@ -130,12 +129,10 @@ def dashboard(uid, user):
         c['mistakes']
     )
 
-    # Optional collapsible timer.
     focus_timer(uid)
 
     st.divider()
 
-    # Upcoming study tasks.
     pending = [
         task for task in ts
         if task['status'] != 'Completed'
@@ -156,8 +153,6 @@ def dashboard(uid, user):
             'No pending tasks. Open Study Planner to add your next task.'
         )
 
-    # Quiz performance: use readable quiz labels instead of a timestamp
-    # index, which can produce confusing axis labels in Streamlit charts.
     st.subheader('Quiz performance')
     if at:
         df = pd.DataFrame(at).copy()

@@ -1,8 +1,18 @@
+
 # STUDIGENCE AI
 ### An AI-Powered All-in-One Student Learning and Academic Assistance Platform
 
 <p align="center">
   <strong>Learn Smarter. Prepare Better. Grow Further.</strong>
+</p>
+
+<p align="center">
+  <a href="https://studigence-ai.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Open_App-success?style=for-the-badge&logo=streamlit" alt="Live Demo">
+  </a>
+  <a href="https://github.com/Habibah-04/STUDIGENCE_AI">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-black?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
 </p>
 
 <p align="center">
@@ -14,6 +24,7 @@
 </p>
 
 ---
+
 
 ## About the Project
 

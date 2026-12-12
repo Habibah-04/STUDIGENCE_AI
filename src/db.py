@@ -7,13 +7,10 @@ import json
 from pathlib import Path
 from datetime import datetime, date, timedelta
 
-
-# Database location can be overridden using STUDIGENCE_DB_PATH.
 DB_PATH = os.getenv(
     "STUDIGENCE_DB_PATH",
     str(Path(__file__).resolve().parents[1] / "data" / "studigence.db"),
 )
-
 
 def conn():
     """Create and return a SQLite connection."""
@@ -491,7 +488,6 @@ def create_password_reset_token(email):
         if not user:
             return None
 
-        # Invalidate previous outstanding reset links for this user.
         c.execute(
             """
             UPDATE password_reset_tokens
@@ -501,7 +497,6 @@ def create_password_reset_token(email):
             (user["id"],),
         )
 
-        # Remove expired/used tokens to keep the table small.
         c.execute(
             """
             DELETE FROM password_reset_tokens
@@ -574,7 +569,6 @@ def reset_password_with_token(token, new_password):
             (password_hash, salt, record["user_id"]),
         )
 
-        # Mark every outstanding token for this user as used.
         c.execute(
             """
             UPDATE password_reset_tokens

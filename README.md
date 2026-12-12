@@ -355,7 +355,8 @@ I plan to explore the following improvements in future versions:
 
 - GitHub: [Habibah-04](https://github.com/Habibah-04)
 - Portfolio: [My Portfolio](https://myportfolio-auif.onrender.com)
-- Project Repository: [STUDIGENCE AI](https://github.com/Habibah-04/STUDIGENCE_AI)
+- Project Repository: [STUDIGENCE AI Repo](https://github.com/Habibah-04/STUDIGENCE_AI)
+- Live Website: [STUDIGENCE AI Live](https://studigence-ai.streamlit.app)
 
 ---
 

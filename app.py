@@ -76,7 +76,49 @@ if "user" not in st.session_state:
 if "page" not in st.session_state:
     st.session_state.page = "Dashboard"
 
+def send_password_reset_email(email, token):
+    smtp_email = st.secrets.get(
+        "SMTP_EMAIL", os.getenv("SMTP_EMAIL", "")
+    )
+    smtp_password = st.secrets.get(
+        "SMTP_APP_PASSWORD",
+        os.getenv("SMTP_APP_PASSWORD", "")
+    )
+    app_url = st.secrets.get(
+        "APP_URL",
+        os.getenv("APP_URL", "http://localhost:8501")
+    )
 
+    if not smtp_email or not smtp_password:
+        raise ValueError("Email service is not configured.")
+
+    reset_link = f"{app_url}/?reset_token={token}"
+
+    message = EmailMessage()
+    message["Subject"] = "STUDIGENCE AI - Password Reset"
+    message["From"] = smtp_email
+    message["To"] = email
+
+    message.set_content(f"""
+Hello,
+
+We received a request to reset your STUDIGENCE AI password.
+
+Click the link below to create a new password:
+
+{reset_link}
+
+This link expires in 30 minutes and can only be used once.
+
+If you did not request this reset, please ignore this email.
+
+Regards,
+STUDIGENCE AI Team
+""")
+
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+        server.login(smtp_email, smtp_password)
+        server.send_message(message)
 
 
 def auth_screen():

@@ -335,6 +335,12 @@ I plan to explore the following improvements in future versions:
 
 ---
 
+## Application Screenshots
+
+Application screenshots (SAI1.png to SAI61.png) are available in the `assets/` folder of this repository.
+
+---
+
 ## Project Information
 
 | Detail | Information |
